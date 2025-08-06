@@ -29,5 +29,21 @@
         <div class="circle" id="two"></div>
         <div class="circle" id="three"></div>
     </div>
+    <script>
+        const circles=document.getElementsByClassName('circle')
+        const c1=document.getElementById('one');
+        c1.style.background='red'
+
+        function changestate(circle){
+         for(let i of circles){
+            circle.style.background=''
+         }
+
+           setInterval(changestate,1000) 
+
+        }
+
+        
+    </script>
 </body>
 </html>
