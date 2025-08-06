@@ -50,3 +50,8 @@ console.log(myobject.item.product)
 console.log(myobject.item.qty)
 console.log(myobject.item.prc)
 
+myobject.payment.transID='gsfgsg-EWRWRTWTW';
+console.log(myobject.payment.transID)
+
+myobject.orderTotal=56667788888998;
+console.log(myobject.orderTotal)
