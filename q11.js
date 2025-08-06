@@ -55,3 +55,6 @@ console.log(myobject.payment.transID)
 
 myobject.orderTotal=56667788888998;
 console.log(myobject.orderTotal)
+
+const datajson=JSON.stringify(myobject)
+const dataobject = parse
