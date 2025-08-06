@@ -112,3 +112,17 @@ const products = [
     }
   }
 )
+
+products.map(item=>{
+    if(item.category==='electronic' || item.tags==='electronic'){
+        console.log(item)
+    }
+  }
+)
+
+products.map(item=>{
+    if(item.name='blender'){
+        console.log(item)
+    }
+  }
+)
